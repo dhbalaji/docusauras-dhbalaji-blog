@@ -73,11 +73,6 @@ export default function HomepageFeatures(): JSX.Element {
               <p>
                 Balaji is a Lead Frontend Engineer at Sabre Travel Technologies, building scalable enterprise products and AI-enabled user interface design systems. A Toastmasters leader and lifelong tech nerd, he brings clarity, discipline, and maintainability to every system he designs. He focuses on practical innovation, strong engineering foundations, and sharing real-world learning with the wider tech community.
               </p>
-              <p>
-                If you need proven frontend leadership, <a className="" href="mailto:balaji@dhbalaji.dev">
-                  Email me!
-                </a>
-              </p>
             </div>
             <div className={"text--center"}>
               <a
