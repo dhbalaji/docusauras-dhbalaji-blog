@@ -2,7 +2,6 @@
   "name": "blog2",
   "version": "0.0.1",
   "private": true,
-  "packageManager": "pnpm@12.26.0",
   "scripts": {
     "preinstall": "node scripts/check-package-age.js && npx only-allow pnpm",
     "docusaurus": "docusaurus",
