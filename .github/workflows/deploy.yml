@@ -14,19 +14,23 @@ jobs:
       - name: Check out repo
         uses: actions/checkout@v4 # Updated to v4 for security/speed
 
-      # 2. Setup Node.js
+      # 2. Setup pnpm & Node.js
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 24.14.0
+          node-version: 26.14.0
+          cache: 'pnpm'
 
       # 3. Install dependencies
       - name: Install dependencies
-        run: npm install
+        run: pnpm install --frozen-lockfile
 
       # 4. Build the site
       - name: Build Docusaurus website
-        run: npm run build
+        run: pnpm run build
 
       # 5. Deploy to GitHub Pages
       - name: Deploy to GitHub Pages

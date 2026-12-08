@@ -2,8 +2,9 @@
   "name": "blog2",
   "version": "0.0.1",
   "private": true,
+  "packageManager": "pnpm@12.26.0",
   "scripts": {
-    "preinstall": "node scripts/check-package-age.js && npx only-allow npm",
+    "preinstall": "node scripts/check-package-age.js && npx only-allow pnpm",
     "docusaurus": "docusaurus",
     "dev": "docusaurus start --host 0.0.0.0 --port 3000",
     "build": "docusaurus build",
@@ -18,28 +19,27 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@docusaurus/core": "^3.10.1",
-    "@docusaurus/plugin-google-gtag": "^3.10.1",
-    "@docusaurus/preset-classic": "^3.10.1",
+    "@docusaurus/core": "^3.10.2",
+    "@docusaurus/plugin-google-gtag": "^3.10.2",
+    "@docusaurus/preset-classic": "^3.10.2",
     "@mdx-js/react": "^3.1.1",
+    "babel-plugin-prismjs": "^2.1.0",
     "classnames": "^2.5.1",
     "clsx": "^2.1.1",
-    "husky": "^9.1.7",
+    "docusaurus-plugin-sass": "^0.2.7",
     "prism-react-renderer": "^2.4.1",
     "prismjs": "^1.30.0",
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sass": "^1.108.2"
   },
   "devDependencies": {
-    "@docusaurus/module-type-aliases": "^3.9.2",
-    "@tsconfig/docusaurus": "^2.0.9",
-    "@types/node": "^24.10.1",
-    "babel-plugin-prismjs": "^2.1.0",
-    "cross-env": "^7.0.3",
-    "docusaurus-plugin-sass": "^0.2.6",
-    "mcp-hello-world": "^1.1.2",
-    "sass": "^1.30.0",
-    "typescript": "^5.9.3"
+    "@docusaurus/module-type-aliases": "^3.10.2",
+    "@tsconfig/docusaurus": "^2.0.10",
+    "@types/node": "^26.6.11",
+    "cross-env": "^10.1.0",
+    "husky": "^9.1.7",
+    "typescript": "^7.0.2"
   },
   "browserslist": {
     "production": [
