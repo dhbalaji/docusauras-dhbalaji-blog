@@ -1,11 +1,11 @@
 // @ts-check
 // Note: type annotations allow type checking and IDEs autocompletion
 
-const {themes} = require("prism-react-renderer");
+const { themes } = require("prism-react-renderer");
 
 /** @type {import("@docusaurus/types").Config} */
 const config = {
-  title: "dhbalaji, lead design technologist at Sabre",
+  title: "dhbalaji, principal engineer frontend at Sabre",
   tagline: "Sponsored by dhbalaji.dev",
   url: "https://dhbalaji.dev",
   baseUrl: "/",
@@ -100,7 +100,7 @@ const config = {
                 label: "Articles",
                 to: "blog",
               },
-               {
+              {
                 label: "PR Corner",
                 to: "pr-corner",
               },
